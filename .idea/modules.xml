@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/baiTap/baiTap.iml" filepath="$PROJECT_DIR$/baiTap/baiTap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/buoi13.iml" filepath="$PROJECT_DIR$/buoi13.iml" />
+      <module fileurl="file://$PROJECT_DIR$/thucHanh/thucHanh.iml" filepath="$PROJECT_DIR$/thucHanh/thucHanh.iml" />
+    </modules>
+  </component>
+</project>
